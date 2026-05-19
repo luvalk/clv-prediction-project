@@ -1,0 +1,13 @@
+Model Performance:
+Best CLV Model: Random Forest Regressor (R² ~0.85)
+
+Best Churn Model: Gradient Boosting Classifier (AUC-ROC ~0.88)
+
+Key Insights:
+Top CLV Drivers: Total Purchases, Average Order Value, Membership Years
+
+Churn Indicators: Days since last purchase, cart abandonment rate, customer service calls
+
+Geographic Patterns: USA dominates in volume, Australia in average CLV
+
+Customer Segments: "Very High" CLV segment has <10% churn rate
